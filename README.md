@@ -2,11 +2,9 @@
 
 
                                             
-                                                 𝔴𝔬𝔯𝔨 𝔦𝔫 𝔭𝔯𝔬𝔤𝔯𝔢𝔰𝔰, 𝔰𝔬𝔯𝔯𝔶 !
+<img width="1054" height="690" alt="tumblr_ef2e27b356c755c72bf4a64cb0d1c346_43e909c2_1280" src="https://github.com/user-attachments/assets/4c6d4c66-7c40-4b35-9abe-3bc9f4a28303" />
 
 
-
-<img width="1390" height="730" alt="tumblr_6bf1d5a78fc7ac911d146e6052eb5491_9ce876f2_2048" src="https://github.com/user-attachments/assets/37b18ae0-0e34-42aa-a21f-8e73922811a1" />
 
 
 ```ansi
